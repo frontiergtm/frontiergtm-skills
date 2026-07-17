@@ -30,9 +30,10 @@ Add the public FrontierGTM marketplace:
 
 ```bash
 codex plugin marketplace add ryanpollock/frontiergtm-skills
+codex plugin add frontiergtm@frontiergtm
 ```
 
-Then open `/plugins`, select the FrontierGTM marketplace, and install the FrontierGTM plugin. Start a new task after installation. OpenAI plugins are available in ChatGPT Work mode and supported Codex surfaces, not standard Chat mode or mobile.
+Alternatively, open `/plugins`, select the FrontierGTM marketplace, and install the FrontierGTM plugin there. Start a new task after installation. OpenAI plugins are available in ChatGPT Work mode and supported Codex surfaces, not standard Chat mode or mobile.
 
 ## Hermes Agent
 
