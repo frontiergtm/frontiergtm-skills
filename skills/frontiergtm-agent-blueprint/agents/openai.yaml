@@ -1,0 +1,4 @@
+interface:
+  display_name: "FrontierGTM Agent Blueprint"
+  short_description: "Design a useful, governable GTM agent"
+  default_prompt: "Use $frontiergtm-agent-blueprint to turn this recurring GTM job into a buildable agent system."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "FrontierGTM Scan"
+  short_description: "Diagnose a technical company’s GTM story"
+  default_prompt: "Use $frontiergtm-scan to diagnose our positioning and recommend the three highest-leverage GTM moves."

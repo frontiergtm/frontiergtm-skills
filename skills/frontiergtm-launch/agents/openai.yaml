@@ -1,0 +1,4 @@
+interface:
+  display_name: "FrontierGTM Launch"
+  short_description: "Build an evidence-grounded launch plan"
+  default_prompt: "Use $frontiergtm-launch to build an evidence-grounded launch strategy for this product."

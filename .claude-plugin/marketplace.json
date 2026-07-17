@@ -1,0 +1,13 @@
+{
+  "name": "frontiergtm",
+  "owner": {
+    "name": "FrontierGTM"
+  },
+  "plugins": [
+    {
+      "name": "frontiergtm",
+      "description": "Evidence-grounded GTM skills for AI and technical infrastructure companies.",
+      "source": "./"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "FrontierGTM Signal"
+  short_description: "Turn market changes into GTM action"
+  default_prompt: "Use $frontiergtm-signal to find the market changes we should act on now."

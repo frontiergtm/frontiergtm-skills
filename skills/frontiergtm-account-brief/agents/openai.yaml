@@ -1,0 +1,4 @@
+interface:
+  display_name: "FrontierGTM Account Brief"
+  short_description: "Build an evidence-backed account strategy"
+  default_prompt: "Use $frontiergtm-account-brief to prepare an evidence-backed brief for this target account."
