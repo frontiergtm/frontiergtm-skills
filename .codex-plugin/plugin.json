@@ -1,6 +1,6 @@
 {
   "name": "frontiergtm",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Evidence-grounded GTM workflows for AI and technical infrastructure companies.",
   "author": {
     "name": "FrontierGTM",
@@ -8,7 +8,7 @@
     "url": "https://www.frontiergtm.ai"
   },
   "homepage": "https://www.frontiergtm.ai/skills",
-  "repository": "https://github.com/ryanpollock/frontiergtm-skills",
+  "repository": "https://github.com/frontiergtm/frontiergtm-skills",
   "license": "MIT",
   "keywords": ["gtm", "marketing", "sales", "launch", "positioning", "agents"],
   "skills": "./skills/",

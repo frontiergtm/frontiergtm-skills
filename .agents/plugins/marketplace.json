@@ -8,7 +8,7 @@
       "name": "frontiergtm",
       "source": {
         "source": "url",
-        "url": "https://github.com/ryanpollock/frontiergtm-skills.git",
+        "url": "https://github.com/frontiergtm/frontiergtm-skills.git",
         "ref": "main"
       },
       "policy": {
