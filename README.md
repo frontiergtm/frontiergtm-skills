@@ -19,7 +19,7 @@ Each skill follows the [Agent Skills](https://agentskills.io) format and package
 Install the collection with the universal Agent Skills installer:
 
 ```bash
-npx skills add ryanpollock/frontiergtm-skills
+npx skills add frontiergtm/frontiergtm-skills
 ```
 
 The installer supports Codex, Claude Code, Cursor, and other compatible agents. Choose the user or project scope offered by your client.
@@ -29,7 +29,7 @@ The installer supports Codex, Claude Code, Cursor, and other compatible agents. 
 Add the public FrontierGTM marketplace:
 
 ```bash
-codex plugin marketplace add ryanpollock/frontiergtm-skills
+codex plugin marketplace add frontiergtm/frontiergtm-skills
 codex plugin add frontiergtm@frontiergtm
 ```
 
@@ -38,9 +38,9 @@ Alternatively, open `/plugins`, select the FrontierGTM marketplace, and install 
 ## Hermes Agent
 
 ```bash
-hermes skills tap add ryanpollock/frontiergtm-skills
+hermes skills tap add frontiergtm/frontiergtm-skills
 hermes skills search frontiergtm
-hermes skills install ryanpollock/frontiergtm-skills/frontiergtm-scan
+hermes skills install frontiergtm/frontiergtm-skills/frontiergtm-scan
 ```
 
 Replace `frontiergtm-scan` with any skill in the collection.
