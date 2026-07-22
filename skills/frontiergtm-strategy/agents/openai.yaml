@@ -1,0 +1,4 @@
+interface:
+  display_name: "FrontierGTM Strategy"
+  short_description: "Build a decisive, evidence-grounded GTM strategy"
+  default_prompt: "Use $frontiergtm-strategy to turn this company context into a focused GTM strategy and 90-day decision agenda."

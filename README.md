@@ -8,6 +8,7 @@ Each skill follows the [Agent Skills](https://agentskills.io) format and package
 
 | Skill | Use it to | Deliverable |
 | --- | --- | --- |
+| `frontiergtm-strategy` | Make the governing choices for where to play, how to win, and what not to do | An evidence-grounded GTM strategy and 90-day decision agenda |
 | `frontiergtm-scan` | Diagnose positioning, buyer clarity, differentiation, proof, and conversion | A scored GTM diagnosis and three ranked moves |
 | `frontiergtm-signal` | Research recent market and competitor changes worth acting on | A source-backed executive signal brief |
 | `frontiergtm-launch` | Pressure-test and plan a coordinated market launch | A launch verdict, thesis, claim stack, and 14-day plan |
